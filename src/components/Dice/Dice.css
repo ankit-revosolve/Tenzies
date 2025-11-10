@@ -1,0 +1,19 @@
+.dice{
+    width: 35px;
+    height: 35px;
+    border-radius:4px ;
+    border: none;
+    background-color: #FFFFFF;
+    box-shadow: 0px 2px 2px 0px #00000026;
+    font-size: 21px;
+    color: #2B283A;
+    font-weight: 700;
+}
+
+.dice.on{
+    background-color: #59E391;
+}
+
+.dice:hover{
+    cursor: pointer;
+}
