@@ -5,6 +5,7 @@ import "./Main.css"
 function Main() {
   const [isWon, setIsWon] = useState(false)
   const [diceState, setDiceState] = useState(() => generateNewDice())
+  const [count,setCount] = useState(0)
 
   // 🔹 Generate initial dice set
   function generateNewDice() {
@@ -17,6 +18,7 @@ function Main() {
 
   // 🔹 Roll dice that aren’t frozen
   function rollDice() {
+    setCount(prev => prev+1)
     if (isWon) {
       // If game won, reset to a new one
       setIsWon(false)
@@ -77,6 +79,8 @@ function Main() {
           current value between rolls.
         </h3>
       </div>
+
+      <h2>roll count: {count}</h2>
 
       <section className="play__area">
         {diceState.map(die => (
